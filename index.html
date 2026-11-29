@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#193b30">
+<meta name="description" content="Анастасия Комиссарова — экопросвещение, волонтёрство, проекты и командная работа.">
+<title>Анастасия Комиссарова — портфолио</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#193b30;--forest2:#294d3d;--sage:#dfe7d8;--cream:#f7f5ee;--paper:#fffefa;--ink:#202a24;--muted:#68736b;--line:#dce2d8;--clay:#bd7957;--lime:#d4dfad}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 "DM Sans",sans-serif}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:13px;font-weight:700;letter-spacing:.13em;color:var(--forest);text-decoration:none}
+nav{display:flex;gap:25px}nav a{text-decoration:none;color:var(--muted);font-size:13px}nav a:hover{color:var(--clay)}
+.hero{background:var(--forest);color:var(--paper);padding:56px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .85fr;gap:8%;align-items:center}
+.kicker,.section-kicker{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:700;color:var(--clay)}
+.hero .kicker{color:var(--lime)}
+h1,h2,h3{font-weight:500;line-height:1.12;margin-top:0}
+h1,h2{font-family:"Playfair Display",serif;letter-spacing:-.025em}
+h1{font-size:clamp(54px,7vw,88px);margin:18px 0 24px}
+.hero .lead{font-size:20px;line-height:1.55;max-width:590px;color:#e5ebe3}
+.hero p:not(.lead){color:#cbd8cd;max-width:570px}
+.hero-photo{height:550px;max-width:440px;margin-left:auto;position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:220px 220px 8px 8px}
+.hero-photo:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid #d4dfad70;border-radius:220px 220px 8px 8px;pointer-events:none}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:30px;text-decoration:none;font-size:13px;font-weight:700;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--lime);color:var(--forest)}.btn-ghost{border:1px solid #ffffff70;color:white}
+.ticker{background:var(--lime);color:var(--forest);padding:11px 0;text-align:center;text-transform:uppercase;letter-spacing:.15em;font-size:10px;font-weight:700}
+section{padding:88px 0}.section-kicker{color:var(--clay)}
+h2{font-size:clamp(36px,4.8vw,57px);color:var(--forest);margin:14px 0 22px}
+.intro{max-width:720px;color:var(--muted);font-size:18px}
+.about{display:grid;grid-template-columns:.75fr 1.25fr;gap:9%;align-items:start}
+.about-aside{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+.about-copy p{color:#59665d}.quote{font:600 24px/1.4 "Playfair Display",serif!important;color:var(--forest)!important;border-left:2px solid var(--clay);padding-left:22px;margin:28px 0}
+.powers{background:var(--sage)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.power{background:var(--paper);padding:24px 22px;border:1px solid var(--line);min-height:220px}
+.num{font-size:10px;letter-spacing:.13em;font-weight:700;color:var(--clay)}
+.power h3{font:600 22px/1.18 "Playfair Display",serif;color:var(--forest);margin:24px 0 10px}
+.power p,.story p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:0 38px;margin-top:36px}
+.story{padding:23px 0 25px;border-top:1px solid var(--line)}
+.tag{font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--clay)}
+.story h3{font:600 22px/1.2 "Playfair Display",serif;color:var(--forest);margin:10px 0}
+.story p+p{margin-top:9px}.story a{color:var(--forest);font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+.feature{background:var(--forest);color:white}.feature h2{color:var(--paper)}.feature .section-kicker{color:var(--lime)}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}
+.feature p,.feature li{color:#d5dfd5}.feature ul{padding-left:20px}.feature li{margin:9px 0}
+.feature-note{margin-top:28px;padding:20px 24px;border:1px solid #ffffff35;color:#f0f3eb;font-family:"Playfair Display",serif;font-size:20px;line-height:1.4}
+.education{display:grid;grid-template-columns:1fr 1fr;gap:25px 55px;margin-top:38px}
+.edu-card{border-top:1px solid var(--line);padding-top:18px}.year{font-size:11px;letter-spacing:.12em;color:var(--clay);font-weight:700}
+.edu-card h3{font:600 23px "Playfair Display",serif;color:var(--forest);margin:8px 0}.edu-card p{color:var(--muted);margin:0;font-size:14px}
+.publications{background:#ecefe7}.pub-list{columns:2;column-gap:55px;margin-top:30px;padding-left:22px}
+.pub-list li{break-inside:avoid;margin:0 0 16px;padding-left:5px;color:#566259;font-size:14px}
+.gallery-section{padding-bottom:100px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:36px}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:var(--sage)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.045)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 13px 10px;background:linear-gradient(transparent,#14281fbd);color:white;font-size:11px}
+.gallery .wide{grid-column:span 2}.gallery .tall{grid-row:span 2}
+.closing{background:var(--lime);text-align:center;padding:78px 0}.closing h2{max-width:760px;margin:14px auto 18px}.closing p{max-width:630px;margin:0 auto 25px;color:#4f5c4d}
+footer{background:#122c23;color:#d9e1d8;padding:25px 0;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:850px){.hero-grid,.about,.feature-grid{grid-template-columns:1fr}.hero-photo{height:480px;margin:35px auto 0}.cards{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}nav{gap:12px}nav a{font-size:11px}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}header{height:68px}.brand{font-size:11px}nav{display:none}.hero{padding:42px 0 55px}.hero-photo{height:410px;width:min(100%,360px)}.hero .lead{font-size:17px}section{padding:65px 0}.cards{gap:9px}.power{padding:18px 15px;min-height:210px}.power h3{font-size:19px}.education{grid-template-columns:1fr;gap:22px}.pub-list{columns:1}.gallery{grid-auto-rows:155px;gap:8px}.gallery .tall{grid-row:span 1}.foot{display:block}.foot span{display:block;margin:5px 0}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="#">А.К. / ПОРТФОЛИО</a>
+<nav aria-label="Основная навигация">
+<a href="#about">Обо мне</a><a href="#projects">Мой путь</a><a href="#camp">Кэмп-лидерство</a><a href="#gallery">Галерея</a><a href="#contacts">Контакт</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="kicker">Экопросвещение · люди · приключения</div>
+<h1>Привет,<br>я Настя!</h1>
+<p class="lead">Анастасия Комиссарова — экопросветитель, волонтёр, организатор и человек, которому всегда есть что рассказать у костра.</p>
+<p>Умею говорить о сложном простым языком, придумывать активности и превращать незнакомую группу в команду.</p>
+<div class="actions"><a class="btn btn-primary" href="#camp">Почему я — кэмп-лидер</a><a class="btn btn-ghost" href="#projects">Посмотреть мой путь ↓</a></div>
+</div>
+<div class="hero-photo"><img src="assets/hero-nastya.jpg" alt="Анастасия с велосипедом на прогулке"></div>
+</div>
+</section>
+<div class="ticker">любопытство · забота · командный дух · экологическое мышление · приключения</div>
+
+<section id="about">
+<div class="wrap about">
+<div><div class="section-kicker">01 / Знакомство</div><h2>Мне интересно,<br>как устроен мир.</h2><div class="about-aside">Экопросвещение · волонтёрство · коммуникации · английский язык</div></div>
+<div class="about-copy">
+<p>Я люблю узнавать новое, делиться знаниями и создавать пространства, в которых людям хочется включаться. В моей жизни удивительным образом соседствуют заповедные территории, экологические проекты, коммуникации и английский язык.</p>
+<p>Я экопросветитель и спикер, сертифицированный эконаставник, репетитор английского и SMM-специалист. За каждым из этих занятий стоит одно общее — интерес к людям и желание делать полезные вещи вместе.</p>
+
+</div>
+</div>
+</section>
+
+<section class="powers">
+<div class="wrap">
+<div class="section-kicker">02 / Набор суперспособностей</div>
+<h2>Что может случиться,<br>если мы окажемся в одном лагере?</h2>
+<div class="cards">
+<article class="power"><span class="num">01 — WILD</span><h3>Медведи? Зубры? Легко.</h3><p>Могу рассказать, как вести себя при встрече с медведем в лесу. А ещё две недели провела рядом с зубрами в национальном парке «Смоленское Поозерье».</p></article>
+<article class="power"><span class="num">02 — ECO</span><h3>Экология без скуки</h3><p>Провожу лекции и мастер-классы по апсайклингу, говорю об экологичном образе жизни и заповедных территориях.</p></article>
+<article class="power"><span class="num">03 — ENGLISH</span><h3>Английский для всех</h3><p>Помогу заговорить на английском и пятилетке, и взрослому. За плечами — более 40 учеников и разговорные клубы.</p></article>
+<article class="power"><span class="num">04 — TEAM</span><h3>Собрать команду</h3><p>Умею организовывать события, распределять задачи, поддерживать участников и находить общий язык с разными людьми.</p></article>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<div class="section-kicker">03 / Мой маршрут</div>
+<h2>От университетских инициатив<br>до заповедных троп.</h2>
+<p class="intro">Несколько остановок на пути, который научил меня работать с командами, выступать, придумывать форматы и заботиться о природе не только на словах.</p>
+<div class="timeline">
+<article class="story"><span class="tag">Экопросвещение</span><h3>Лекции и арт-встречи «ЭкоКультура»</h3><p>Лектор в 2024 и 2025 годах: выступления об экологическом мышлении и заповедниках. Также организовывала творческие мастер-классы с молодёжным клубом «Адреналин».</p><p><a href="https://vk.ru/wall-223475609_165" target="_blank" rel="noopener">Арт-встречи ↗</a> · <a href="https://vk.ru/wall-57442898_5743" target="_blank" rel="noopener">Мастер-классы ↗</a></p></article>
+<article class="story"><span class="tag">Практика</span><h3>АНО «Зелёнка»</h3><p>Амбассадор экологического экоцентра: провожу мастер-классы по апсайклингу вторсырья и экологические лекции.</p></article>
+<article class="story"><span class="tag">Заповедные территории</span><h3>Национальный парк «Смоленское Поозерье»</h3><p>Волонтёр-помощник экскурсовода: проводила экскурсии и консультировала посетителей. И да, именно там были те самые две недели рядом с зубрами.</p></article>
+<article class="story"><span class="tag">Коммуникации</span><h3>Марафон «Беспакетность»</h3><p>В 2025 году отвечала за информационных партнёров, SMM, коммуникацию с участниками и победителями проекта движения «РазДельный Сбор».</p></article>
+<article class="story"><span class="tag">Наставничество</span><h3>Сертифицированный эконаставник</h3><p>Прошла обучение в Перми в 2023 году, затем получила практический опыт организации школьных экологических проектов.</p></article>
+<article class="story"><span class="tag">Командная работа</span><h3>Студенческие инициативы</h3><p>В ReGreen занималась фото- и видеосъёмкой, помогала с мероприятиями и раздельным сбором. Руководила отделением ассоциации «Покров»: команда из 10 человек, межвузовский турнир «Что? Где? Когда?» и волонтёрская помощь приютам.</p></article>
+</div>
+</div>
+</section>
+
+<section class="feature" id="camp">
+<div class="wrap feature-grid">
+<div><div class="section-kicker">04 / Почему кэмп-лидерство</div><h2>Я умею быть рядом — и вести за собой.</h2></div>
+<div>
+<p>Для меня кэмп-лидер — это не просто человек с расписанием активностей. Это тот, кто замечает людей, помогает каждому почувствовать себя частью команды, поддерживает инициативу и создаёт атмосферу, в которой безопасно пробовать новое.</p>
+<ul><li>Опыт управления командой и организации мероприятий.</li><li>Практика работы с детьми, подростками и взрослыми.</li><li>Навык публичных выступлений и объяснения сложных тем.</li><li>Экологическая повестка, которую можно превратить в игру, маршрут или общее дело.</li></ul>
+<div class="feature-note">Мне хочется привезти в программу энергию, включённость, любопытство и заботу — и помочь участникам создать свои лучшие общие воспоминания.</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="section-kicker">05 / Учёба и работа</div><h2>Люблю соединять разные области.</h2>
+<div class="education">
+<div class="edu-card"><div class="year">2017 — 2021</div><h3>Бакалавриат</h3><p>«Зарубежное регионоведение: страны Северной Европы». Английский и шведский языки.</p></div>
+<div class="edu-card"><div class="year">2021 — 2022</div><h3>Магистратура</h3><p>«Реклама и коммуникации в международной сфере». Диссертация — о продвижении экологической повестки в вузах средствами PR.</p></div>
+<div class="edu-card"><div class="year">2022 — 2025</div><h3>Коммуникации и SMM</h3><p>Отдел развития карьеры СПбПУ, ООО «Юнит-Сервис», экологический проект «Беспакетность».</p></div>
+<div class="edu-card"><div class="year">2021 — настоящее время</div><h3>Преподавание английского</h3><p>Более 40 учеников — дети и взрослые; три года ведения очных и онлайн-разговорных клубов.</p></div>
+</div>
+</div>
+</section>
+
+<section class="publications">
+<div class="wrap">
+<div class="section-kicker">06 / Исследовательская сторона</div><h2>Мне важно не только делать,<br>но и разбираться.</h2>
+<p class="intro">Публикации и конференции о североевропейском регионе, экологической политике, коммуникациях и экологическом мышлении.</p>
+<ol class="pub-list">
+<li>«Влияние экологического права на экономику Швеции». Неделя науки СПбПУ, 2019, с. 390–391.</li>
+<li>«Экономико-политическая интеграция Скандинавских стран». Неделя науки СПбПУ, 2020, с. 194–196.</li>
+<li>«Экологическая политика: опыт Швеции для России». Россия в глобальном мире, 2021, № 20(43), с. 49–60. DOI: 10.48612/rg/RGW.20.5.</li>
+<li>«Развитие экожурналистики в России: её репрезентативный образ в настоящее время». ВГУ, 2021, с. 59–60.</li>
+<li>«Формирование экологического мышления студенчества через цифровую информационную среду вуза (на примере СПбПУ)». ПКМ-2021, 2022, с. 971–976.</li>
+<li>«Усиление роли экологических аспектов в политических дискурсах XXI века». Первый Московский политологический форум, 2022, с. 105–107.</li>
+</ol>
+</div>
+</section>
+
+<section class="gallery-section" id="gallery">
+<div class="wrap">
+<div class="section-kicker">07 / Немного жизни между проектами</div><h2>Полевые заметки</h2>
+<p class="intro">Люди, места, встречи и моменты, из которых складывается мой путь.</p>
+<div class="gallery">
+<figure class="tall"><img src="assets/gallery-01.jpg" alt="Лекция и встреча" loading="lazy"><figcaption>Лекция и встреча</figcaption></figure>
+<figure><img src="assets/gallery-02.jpg" alt="На природе" loading="lazy"><figcaption>На природе</figcaption></figure>
+<figure class="wide"><img src="assets/gallery-03.jpg" alt="Молодёжное мероприятие" loading="lazy"><figcaption>Молодёжное мероприятие</figcaption></figure>
+<figure><img src="assets/gallery-04.jpg" alt="Команда в горах" loading="lazy"><figcaption>Команда в горах</figcaption></figure>
+<figure><img src="assets/gallery-05.jpg" alt="Выступление" loading="lazy"><figcaption>Выступление</figcaption></figure>
+<figure class="tall"><img src="assets/gallery-06.jpg" alt="Осенняя прогулка" loading="lazy"><figcaption>Осенняя прогулка</figcaption></figure>
+<figure><img src="assets/gallery-07.jpg" alt="Визит-центр" loading="lazy"><figcaption>Визит-центр</figcaption></figure>
+<figure class="wide"><img src="assets/gallery-08.jpg" alt="Экологическая лекция" loading="lazy"><figcaption>Экологическая лекция</figcaption></figure>
+<figure><img src="assets/gallery-09.jpg" alt="Экофестиваль" loading="lazy"><figcaption>Экофестиваль</figcaption></figure>
+<figure><img src="assets/gallery-10.jpg" alt="На экологической тропе" loading="lazy"><figcaption>На экологической тропе</figcaption></figure>
+<figure><img src="assets/gallery-11.jpg" alt="Эконаставничество" loading="lazy"><figcaption>Эконаставничество</figcaption></figure>
+<figure><img src="assets/gallery-12.png" alt="Мастер-класс" loading="lazy"><figcaption>Мастер-класс</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="closing" id="contacts">
+<div class="wrap">
+<div class="section-kicker">08 / Следующая глава</div><h2>Кажется, нам есть что придумать вместе.</h2>
+<p>Буду рада стать частью вашей команды, поддержать участников и помочь сделать программу живой, дружелюбной и запоминающейся.</p>
+<a class="btn" style="background:var(--forest);color:white" href="https://t.me/AIKomissarova" target="_blank" rel="noopener">Написать мне в Telegram ↗</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© Анастасия Комиссарова · 2026</span><span>Сделано с любопытством к миру и любовью к природе.</span><a href="#">Наверх ↑</a></div></footer>
+</body>
+</html>
